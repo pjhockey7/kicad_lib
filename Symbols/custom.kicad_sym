@@ -22,8 +22,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 0.508 -13.716 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49,7 +49,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "TC4427AEOA_0_1"
+		(symbol "TC4427AEOA_1_1"
 			(rectangle
 				(start -6.35 6.35)
 				(end 6.35 -6.35)
@@ -58,11 +58,9 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-		)
-		(symbol "TC4427AEOA_1_1"
 			(pin free line
 				(at -8.89 3.81 0)
 				(length 2.54)
@@ -229,8 +227,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Package_SIP:SIP3_11.6x8.5mm"
+			(at -0.254 -13.462 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -256,7 +254,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "U7812-500_0_1"
+		(symbol "U7812-500_1_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 5.08 -5.08)
@@ -265,11 +263,9 @@
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-		)
-		(symbol "U7812-500_1_1"
 			(pin input line
 				(at -7.62 2.54 0)
 				(length 2.54)
