@@ -1,0 +1,16 @@
+# --- KiCad library ---
+# Editor backups (KiCad writes these next to the library on save)
+*.bak
+*-backups/
+#auto_saved_files#
+
+# Lock files (present only while a library is open)
+*.lck
+~*.lck
+
+# Caches
+fp-info-cache
+
+# --- Editor local history ---
+.history
+.history/
